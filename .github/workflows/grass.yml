@@ -1,0 +1,37 @@
+name: Refresh commit calendars
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: grass-calendar
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: SunshineMoonGit/grass@9f92ffd148b8b3e16f8b3abc44a960d749993206
+        with:
+          accounts: SunshineMoonGit, datco-twkang
+          timezone: Asia/Seoul
+          theme: github
+          owners: |
+            {"datco-twkang":["datco-twkang",${{ toJSON(secrets.GRASS_WORK_ORG) }}]}
+          tokens: |
+            {
+              "sunshinemoongit": ${{ toJSON(secrets.GRASS_PERSONAL_TOKEN) }},
+              "datco-twkang": ${{ toJSON(secrets.GRASS_WORK_TOKEN) }}
+            }
+      - name: Save the archive and calendars
+        run: |
+          git add -- grass/activity.json grass/all.svg grass/recent.svg grass/user-*.svg
+          if git diff --cached --quiet
+          then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: 두 계정의 커밋 기록과 프로필 잔디 갱신"
+          git push
