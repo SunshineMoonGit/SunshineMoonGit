@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="864" height="398" viewBox="0 0 864 398" role="img" aria-labelledby="title desc">
-  <title id="title">Commit history · 9,349 commits, 263 active days, 29 days longest streak</title>
+  <title id="title">Commit history · 9,352 commits, 263 active days, 29 days longest streak</title>
   <desc id="desc">2025-12-31 to 2026-12-30. Weekly totals by account, starting Monday.</desc>
   <style>
     text{font:13px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#1f2e29;font-variant-numeric:tabular-nums}
@@ -14,12 +14,12 @@
       .bar { transform-box: fill-box; transform-origin: center bottom; animation: rise 420ms ease-out backwards; animation-delay: calc(500ms + var(--week) * 10ms) }
     }
   </style>
-  <text x="28" y="57" class="count">9,349</text><text x="134" y="57" class="muted strong">commits</text>
+  <text x="28" y="57" class="count">9,352</text><text x="134" y="57" class="muted strong">commits</text>
   <path class="line" d="M221 25V62 M350 25V62"/>
   <text x="245" y="34" class="muted small">Active days</text><text x="245" y="59" class="metric">263</text>
   <text x="374" y="34" class="muted small">Longest streak</text><text x="374" y="59" class="metric">29 days</text>
   <text x="835" y="46" class="muted right">Dec 31, 2025 – Dec 30, 2026</text>
-  <rect x="29" y="85" width="10" height="10" rx="3" fill="#9374e4"/><text x="46" y="95" class="strong">Personal Account<tspan dx="10" class="muted">971</tspan></text>
+  <rect x="29" y="85" width="10" height="10" rx="3" fill="#9374e4"/><text x="46" y="95" class="strong">Personal Account<tspan dx="10" class="muted">974</tspan></text>
   <rect x="233" y="85" width="10" height="10" rx="3" fill="#13a77b"/><text x="250" y="95" class="strong">Work Account<tspan dx="10" class="muted">8,378</tspan></text>
   <text x="695" y="95" class="right muted small">Less</text><rect x="703" y="84" width="12" height="12" rx="2.5" class="c0"/><rect x="718" y="84" width="12" height="12" rx="2.5" class="c1"/><rect x="733" y="84" width="12" height="12" rx="2.5" class="c2"/><rect x="748" y="84" width="12" height="12" rx="2.5" class="c3"/><rect x="763" y="84" width="12" height="12" rx="2.5" class="c4"/><rect x="778" y="84" width="12" height="12" rx="2.5" class="c5"/><text x="835" y="95" class="right muted small">More</text>
   <g transform="translate(0 0)">
@@ -78,7 +78,7 @@
     <g class="week" style="--week:49"><rect x="777.5" y="154" width="12" height="12" rx="2.6" class="c4"><title>2026-12-07 · 89 commits</title></rect><rect x="777.5" y="168.5" width="12" height="12" rx="2.6" class="c4"><title>2026-12-08 · 86 commits</title></rect><rect x="777.5" y="183" width="12" height="12" rx="2.6" class="c5"><title>2026-12-09 · 195 commits</title></rect><rect x="777.5" y="197.5" width="12" height="12" rx="2.6" class="c4"><title>2026-12-10 · 78 commits</title></rect><rect x="777.5" y="212" width="12" height="12" rx="2.6" class="c4"><title>2026-12-11 · 69 commits</title></rect><rect x="777.5" y="226.5" width="12" height="12" rx="2.6" class="c0"><title>2026-12-12 · 0 commits</title></rect><rect x="777.5" y="241" width="12" height="12" rx="2.6" class="c0"><title>2026-12-13 · 0 commits</title></rect></g>
     <g class="week" style="--week:50"><rect x="792" y="154" width="12" height="12" rx="2.6" class="c4"><title>2026-12-14 · 58 commits</title></rect><rect x="792" y="168.5" width="12" height="12" rx="2.6" class="c4"><title>2026-12-15 · 59 commits</title></rect><rect x="792" y="183" width="12" height="12" rx="2.6" class="c4"><title>2026-12-16 · 57 commits</title></rect><rect x="792" y="197.5" width="12" height="12" rx="2.6" class="c4"><title>2026-12-17 · 69 commits</title></rect><rect x="792" y="212" width="12" height="12" rx="2.6" class="c4"><title>2026-12-18 · 54 commits</title></rect><rect x="792" y="226.5" width="12" height="12" rx="2.6" class="c0"><title>2026-12-19 · 0 commits</title></rect><rect x="792" y="241" width="12" height="12" rx="2.6" class="c0"><title>2026-12-20 · 0 commits</title></rect></g>
     <g class="week" style="--week:51"><rect x="806.5" y="154" width="12" height="12" rx="2.6" class="c5"><title>2026-12-21 · 128 commits</title></rect><rect x="806.5" y="168.5" width="12" height="12" rx="2.6" class="c4"><title>2026-12-22 · 71 commits</title></rect><rect x="806.5" y="183" width="12" height="12" rx="2.6" class="c3"><title>2026-12-23 · 46 commits</title></rect><rect x="806.5" y="197.5" width="12" height="12" rx="2.6" class="c5"><title>2026-12-24 · 154 commits</title></rect><rect x="806.5" y="212" width="12" height="12" rx="2.6" class="c0"><title>2026-12-25 · 0 commits</title></rect><rect x="806.5" y="226.5" width="12" height="12" rx="2.6" class="c0"><title>2026-12-26 · 0 commits</title></rect><rect x="806.5" y="241" width="12" height="12" rx="2.6" class="c0"><title>2026-12-27 · 0 commits</title></rect></g>
-    <g class="week" style="--week:52"><rect x="821" y="154" width="12" height="12" rx="2.6" class="c4"><title>2026-12-28 · 94 commits</title></rect><rect x="821" y="168.5" width="12" height="12" rx="2.6" class="c5"><title>2026-12-29 · 316 commits</title></rect><rect x="821" y="183" width="12" height="12" rx="2.6" class="c4"><title>2026-12-30 · 62 commits</title></rect></g>
+    <g class="week" style="--week:52"><rect x="821" y="154" width="12" height="12" rx="2.6" class="c4"><title>2026-12-28 · 94 commits</title></rect><rect x="821" y="168.5" width="12" height="12" rx="2.6" class="c5"><title>2026-12-29 · 316 commits</title></rect><rect x="821" y="183" width="12" height="12" rx="2.6" class="c4"><title>2026-12-30 · 65 commits</title></rect></g>
     <text x="28" y="279" class="strong">Weekly commits</text>
     <path d="M67 371H835" class="line" stroke-dasharray="none"/><text x="53" y="375" class="muted right small">0</text><path d="M67 333H835" class="line" stroke-dasharray="3 3"/><text x="53" y="337" class="muted right small">300</text><path d="M67 295H835" class="line" stroke-dasharray="3 3"/><text x="53" y="299" class="muted right small">600</text>
     <g class="bar" style="--week:0"><title>Week 1 · 0 commits</title></g>
@@ -133,6 +133,6 @@
     <g class="bar" style="--week:49"><title>Week 50 · 517 commits</title><rect x="777.5" y="306.27" width="12" height="64.73" fill="#13a77b"/><rect x="777.5" y="305.51" width="12" height="0.76" fill="#9374e4"/></g>
     <g class="bar" style="--week:50"><title>Week 51 · 297 commits</title><rect x="792" y="334.01" width="12" height="36.99" fill="#13a77b"/><rect x="792" y="333.38" width="12" height="0.63" fill="#9374e4"/></g>
     <g class="bar" style="--week:51"><title>Week 52 · 399 commits</title><rect x="806.5" y="320.97" width="12" height="50.03" fill="#13a77b"/><rect x="806.5" y="320.46" width="12" height="0.51" fill="#9374e4"/></g>
-    <g class="bar" style="--week:52"><title>Week 53 · 472 commits</title><rect x="821" y="324.26" width="12" height="46.74" fill="#13a77b"/><rect x="821" y="311.21" width="12" height="13.05" fill="#9374e4"/></g>
+    <g class="bar" style="--week:52"><title>Week 53 · 475 commits</title><rect x="821" y="324.26" width="12" height="46.74" fill="#13a77b"/><rect x="821" y="310.83" width="12" height="13.43" fill="#9374e4"/></g>
   </g>
 </svg>
