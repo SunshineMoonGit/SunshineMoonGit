@@ -1,5 +1,8 @@
 name: Refresh commit calendars
 on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/grass.yml]
   workflow_dispatch:
   schedule:
     - cron: '17 0 * * *'  # 09:17 KST
@@ -14,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: SunshineMoonGit/grass@30a8ca701ba1efe75b1b57f1300ad7feccff8f8a
+      - uses: SunshineMoonGit/grass@d6b517ae5dee98c46bdfcb14dffe6ee858cb5d00
         with:
           accounts: SunshineMoonGit, datco-twkang
           labels: '{"sunshinemoongit":"Personal Account","datco-twkang":"Work Account"}'
