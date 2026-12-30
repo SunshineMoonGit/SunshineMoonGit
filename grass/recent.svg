@@ -1,0 +1,426 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="387" viewBox="0 0 864 387" role="img" aria-labelledby="title desc">
+  <title id="title">Commit history · 9,318 commits, 263 active days, 29 days longest streak</title>
+  <desc id="desc">sunshinemoongit, datco-twkang · 2025-12-31 to 2026-12-30. Shades begin at 1, 3, 6 and 10 commits per day.</desc>
+  <style>
+    text { font: 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #1f292e; font-variant-numeric: tabular-nums }
+    .frame { fill: #fff; stroke: #d8dee4 }
+    .muted { fill: #596673 }
+    .heading { font-size: 17px; font-weight: 600 }
+    .value { font-size: 26px; font-weight: 650; letter-spacing: -0.7px }
+    .account { font: 13px ui-monospace, "DejaVu Sans Mono", monospace }
+    .right { text-anchor: end }
+    .divider { stroke: #e4e9ed }
+    .c0 { fill: #ebeff2 }
+    .c1 { fill: #9be9a8 }
+    .c2 { fill: #40c463 }
+    .c3 { fill: #30a14e }
+    .c4 { fill: #216e39 }
+    @media (prefers-color-scheme: dark) {
+      .frame { fill: #0d1117; stroke: #30363d }
+      text { fill: #e6edf3 }
+      .muted { fill: #a4afbd }
+      .divider { stroke: #30363d }
+      .c0 { fill: #202831 }
+      .c1 { fill: #216e39 }
+      .c2 { fill: #30a14e }
+      .c3 { fill: #40c463 }
+      .c4 { fill: #9be9a8 }
+    }
+  </style>
+  <rect class="frame" x=".5" y=".5" width="863" height="386" rx="16"/>
+  <g transform="translate(32 25)">
+    <rect class="c2" y="9" width="8" height="8" rx="2"/>
+    <rect class="c4" x="10" y="9" width="8" height="8" rx="2"/>
+    <rect class="c3" x="10" y="-1" width="8" height="8" rx="2"/>
+  </g>
+  <text x="61" y="40" class="heading">Commit history</text>
+  <text x="830" y="39" class="right muted">Dec 31, 2025 – Dec 30, 2026</text>
+  <text x="32" y="79" class="value">9,318</text><text x="32" y="104" class="muted">Commits</text>
+  <text x="306" y="79" class="value">263</text><text x="306" y="104" class="muted">Active days</text>
+  <text x="580" y="79" class="value">29</text><text x="580" y="104" class="muted">Longest streak (days)</text>
+  <path class="divider" d="M32 120H832 M32 337H832"/>
+  <g transform="translate(0 190)">
+    <text x="32" y="-41" class="heading">Last 365 days</text>
+    <text x="32" y="24" class="muted">Mon</text><text x="32" y="52" class="muted">Wed</text><text x="32" y="80" class="muted">Fri</text>
+    <text x="76" y="-10" class="muted">Dec</text>
+    <rect x="76" y="42" width="12" height="12" rx="2.5" class="c0"><title>2025-12-31 · 0 commits</title></rect>
+    <rect x="76" y="56" width="12" height="12" rx="2.5" class="c0"><title>2026-01-01 · 0 commits</title></rect>
+    <rect x="76" y="70" width="12" height="12" rx="2.5" class="c0"><title>2026-01-02 · 0 commits</title></rect>
+    <rect x="76" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-01-03 · 0 commits</title></rect>
+    <rect x="90" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-01-04 · 0 commits</title></rect>
+    <rect x="90" y="14" width="12" height="12" rx="2.5" class="c0"><title>2026-01-05 · 0 commits</title></rect>
+    <rect x="90" y="28" width="12" height="12" rx="2.5" class="c0"><title>2026-01-06 · 0 commits</title></rect>
+    <rect x="90" y="42" width="12" height="12" rx="2.5" class="c1"><title>2026-01-07 · 2 commits</title></rect>
+    <rect x="90" y="56" width="12" height="12" rx="2.5" class="c2"><title>2026-01-08 · 4 commits</title></rect>
+    <rect x="90" y="70" width="12" height="12" rx="2.5" class="c0"><title>2026-01-09 · 0 commits</title></rect>
+    <rect x="90" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-01-10 · 0 commits</title></rect>
+    <rect x="104" y="0" width="12" height="12" rx="2.5" class="c1"><title>2026-01-11 · 2 commits</title></rect>
+    <rect x="104" y="14" width="12" height="12" rx="2.5" class="c2"><title>2026-01-12 · 3 commits</title></rect>
+    <rect x="104" y="28" width="12" height="12" rx="2.5" class="c3"><title>2026-01-13 · 7 commits</title></rect>
+    <rect x="104" y="42" width="12" height="12" rx="2.5" class="c2"><title>2026-01-14 · 5 commits</title></rect>
+    <rect x="104" y="56" width="12" height="12" rx="2.5" class="c3"><title>2026-01-15 · 6 commits</title></rect>
+    <rect x="104" y="70" width="12" height="12" rx="2.5" class="c3"><title>2026-01-16 · 8 commits</title></rect>
+    <rect x="104" y="84" width="12" height="12" rx="2.5" class="c2"><title>2026-01-17 · 5 commits</title></rect>
+    <rect x="118" y="0" width="12" height="12" rx="2.5" class="c3"><title>2026-01-18 · 7 commits</title></rect>
+    <rect x="118" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-01-19 · 10 commits</title></rect>
+    <rect x="118" y="28" width="12" height="12" rx="2.5" class="c3"><title>2026-01-20 · 9 commits</title></rect>
+    <rect x="118" y="42" width="12" height="12" rx="2.5" class="c3"><title>2026-01-21 · 7 commits</title></rect>
+    <rect x="118" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-01-22 · 20 commits</title></rect>
+    <rect x="118" y="70" width="12" height="12" rx="2.5" class="c2"><title>2026-01-23 · 5 commits</title></rect>
+    <rect x="118" y="84" width="12" height="12" rx="2.5" class="c1"><title>2026-01-24 · 1 commit</title></rect>
+    <rect x="132" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-01-25 · 0 commits</title></rect>
+    <rect x="132" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-01-26 · 10 commits</title></rect>
+    <rect x="132" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-01-27 · 13 commits</title></rect>
+    <rect x="132" y="42" width="12" height="12" rx="2.5" class="c3"><title>2026-01-28 · 9 commits</title></rect>
+    <rect x="132" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-01-29 · 32 commits</title></rect>
+    <rect x="132" y="70" width="12" height="12" rx="2.5" class="c3"><title>2026-01-30 · 6 commits</title></rect>
+    <rect x="132" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-01-31 · 0 commits</title></rect>
+    <text x="146" y="-10" class="muted">Feb</text>
+    <rect x="146" y="0" width="12" height="12" rx="2.5" class="c2"><title>2026-02-01 · 4 commits</title></rect>
+    <rect x="146" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-02-02 · 16 commits</title></rect>
+    <rect x="146" y="28" width="12" height="12" rx="2.5" class="c2"><title>2026-02-03 · 3 commits</title></rect>
+    <rect x="146" y="42" width="12" height="12" rx="2.5" class="c3"><title>2026-02-04 · 8 commits</title></rect>
+    <rect x="146" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-02-05 · 22 commits</title></rect>
+    <rect x="146" y="70" width="12" height="12" rx="2.5" class="c3"><title>2026-02-06 · 8 commits</title></rect>
+    <rect x="146" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-02-07 · 0 commits</title></rect>
+    <rect x="160" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-02-08 · 0 commits</title></rect>
+    <rect x="160" y="14" width="12" height="12" rx="2.5" class="c2"><title>2026-02-09 · 5 commits</title></rect>
+    <rect x="160" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-02-10 · 11 commits</title></rect>
+    <rect x="160" y="42" width="12" height="12" rx="2.5" class="c2"><title>2026-02-11 · 5 commits</title></rect>
+    <rect x="160" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-02-12 · 11 commits</title></rect>
+    <rect x="160" y="70" width="12" height="12" rx="2.5" class="c0"><title>2026-02-13 · 0 commits</title></rect>
+    <rect x="160" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-02-14 · 0 commits</title></rect>
+    <rect x="174" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-02-15 · 0 commits</title></rect>
+    <rect x="174" y="14" width="12" height="12" rx="2.5" class="c0"><title>2026-02-16 · 0 commits</title></rect>
+    <rect x="174" y="28" width="12" height="12" rx="2.5" class="c0"><title>2026-02-17 · 0 commits</title></rect>
+    <rect x="174" y="42" width="12" height="12" rx="2.5" class="c0"><title>2026-02-18 · 0 commits</title></rect>
+    <rect x="174" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-02-19 · 12 commits</title></rect>
+    <rect x="174" y="70" width="12" height="12" rx="2.5" class="c2"><title>2026-02-20 · 3 commits</title></rect>
+    <rect x="174" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-02-21 · 0 commits</title></rect>
+    <rect x="188" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-02-22 · 0 commits</title></rect>
+    <rect x="188" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-02-23 · 35 commits</title></rect>
+    <rect x="188" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-02-24 · 26 commits</title></rect>
+    <rect x="188" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-02-25 · 11 commits</title></rect>
+    <rect x="188" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-02-26 · 19 commits</title></rect>
+    <rect x="188" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-02-27 · 39 commits</title></rect>
+    <rect x="188" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-02-28 · 0 commits</title></rect>
+    <text x="202" y="-10" class="muted">Mar</text>
+    <rect x="202" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-03-01 · 0 commits</title></rect>
+    <rect x="202" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-03-02 · 40 commits</title></rect>
+    <rect x="202" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-03-03 · 41 commits</title></rect>
+    <rect x="202" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-03-04 · 58 commits</title></rect>
+    <rect x="202" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-03-05 · 12 commits</title></rect>
+    <rect x="202" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-03-06 · 55 commits</title></rect>
+    <rect x="202" y="84" width="12" height="12" rx="2.5" class="c1"><title>2026-03-07 · 1 commit</title></rect>
+    <rect x="216" y="0" width="12" height="12" rx="2.5" class="c4"><title>2026-03-08 · 66 commits</title></rect>
+    <rect x="216" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-03-09 · 48 commits</title></rect>
+    <rect x="216" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-03-10 · 33 commits</title></rect>
+    <rect x="216" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-03-11 · 63 commits</title></rect>
+    <rect x="216" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-03-12 · 10 commits</title></rect>
+    <rect x="216" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-03-13 · 54 commits</title></rect>
+    <rect x="216" y="84" width="12" height="12" rx="2.5" class="c4"><title>2026-03-14 · 14 commits</title></rect>
+    <rect x="230" y="0" width="12" height="12" rx="2.5" class="c4"><title>2026-03-15 · 53 commits</title></rect>
+    <rect x="230" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-03-16 · 46 commits</title></rect>
+    <rect x="230" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-03-17 · 44 commits</title></rect>
+    <rect x="230" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-03-18 · 108 commits</title></rect>
+    <rect x="230" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-03-19 · 64 commits</title></rect>
+    <rect x="230" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-03-20 · 22 commits</title></rect>
+    <rect x="230" y="84" width="12" height="12" rx="2.5" class="c2"><title>2026-03-21 · 4 commits</title></rect>
+    <rect x="244" y="0" width="12" height="12" rx="2.5" class="c4"><title>2026-03-22 · 13 commits</title></rect>
+    <rect x="244" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-03-23 · 11 commits</title></rect>
+    <rect x="244" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-03-24 · 11 commits</title></rect>
+    <rect x="244" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-03-25 · 33 commits</title></rect>
+    <rect x="244" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-03-26 · 11 commits</title></rect>
+    <rect x="244" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-03-27 · 24 commits</title></rect>
+    <rect x="244" y="84" width="12" height="12" rx="2.5" class="c4"><title>2026-03-28 · 38 commits</title></rect>
+    <rect x="258" y="0" width="12" height="12" rx="2.5" class="c4"><title>2026-03-29 · 13 commits</title></rect>
+    <rect x="258" y="14" width="12" height="12" rx="2.5" class="c3"><title>2026-03-30 · 8 commits</title></rect>
+    <rect x="258" y="28" width="12" height="12" rx="2.5" class="c0"><title>2026-03-31 · 0 commits</title></rect>
+    <text x="258" y="-10" class="muted">Apr</text>
+    <rect x="258" y="42" width="12" height="12" rx="2.5" class="c1"><title>2026-04-01 · 2 commits</title></rect>
+    <rect x="258" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-04-02 · 34 commits</title></rect>
+    <rect x="258" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-04-03 · 39 commits</title></rect>
+    <rect x="258" y="84" width="12" height="12" rx="2.5" class="c4"><title>2026-04-04 · 19 commits</title></rect>
+    <rect x="272" y="0" width="12" height="12" rx="2.5" class="c4"><title>2026-04-05 · 32 commits</title></rect>
+    <rect x="272" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-04-06 · 28 commits</title></rect>
+    <rect x="272" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-04-07 · 28 commits</title></rect>
+    <rect x="272" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-04-08 · 23 commits</title></rect>
+    <rect x="272" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-04-09 · 28 commits</title></rect>
+    <rect x="272" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-04-10 · 34 commits</title></rect>
+    <rect x="272" y="84" width="12" height="12" rx="2.5" class="c3"><title>2026-04-11 · 9 commits</title></rect>
+    <rect x="286" y="0" width="12" height="12" rx="2.5" class="c3"><title>2026-04-12 · 8 commits</title></rect>
+    <rect x="286" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-04-13 · 14 commits</title></rect>
+    <rect x="286" y="28" width="12" height="12" rx="2.5" class="c2"><title>2026-04-14 · 4 commits</title></rect>
+    <rect x="286" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-04-15 · 18 commits</title></rect>
+    <rect x="286" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-04-16 · 28 commits</title></rect>
+    <rect x="286" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-04-17 · 28 commits</title></rect>
+    <rect x="286" y="84" width="12" height="12" rx="2.5" class="c1"><title>2026-04-18 · 1 commit</title></rect>
+    <rect x="300" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-04-19 · 0 commits</title></rect>
+    <rect x="300" y="14" width="12" height="12" rx="2.5" class="c0"><title>2026-04-20 · 0 commits</title></rect>
+    <rect x="300" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-04-21 · 19 commits</title></rect>
+    <rect x="300" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-04-22 · 62 commits</title></rect>
+    <rect x="300" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-04-23 · 12 commits</title></rect>
+    <rect x="300" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-04-24 · 20 commits</title></rect>
+    <rect x="300" y="84" width="12" height="12" rx="2.5" class="c4"><title>2026-04-25 · 11 commits</title></rect>
+    <rect x="314" y="0" width="12" height="12" rx="2.5" class="c4"><title>2026-04-26 · 25 commits</title></rect>
+    <rect x="314" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-04-27 · 39 commits</title></rect>
+    <rect x="314" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-04-28 · 31 commits</title></rect>
+    <rect x="314" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-04-29 · 20 commits</title></rect>
+    <rect x="314" y="56" width="12" height="12" rx="2.5" class="c3"><title>2026-04-30 · 6 commits</title></rect>
+    <text x="314" y="-10" class="muted">May</text>
+    <rect x="314" y="70" width="12" height="12" rx="2.5" class="c1"><title>2026-05-01 · 1 commit</title></rect>
+    <rect x="314" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-05-02 · 0 commits</title></rect>
+    <rect x="328" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-05-03 · 0 commits</title></rect>
+    <rect x="328" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-05-04 · 21 commits</title></rect>
+    <rect x="328" y="28" width="12" height="12" rx="2.5" class="c0"><title>2026-05-05 · 0 commits</title></rect>
+    <rect x="328" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-05-06 · 16 commits</title></rect>
+    <rect x="328" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-05-07 · 30 commits</title></rect>
+    <rect x="328" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-05-08 · 22 commits</title></rect>
+    <rect x="328" y="84" width="12" height="12" rx="2.5" class="c1"><title>2026-05-09 · 1 commit</title></rect>
+    <rect x="342" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-05-10 · 0 commits</title></rect>
+    <rect x="342" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-05-11 · 14 commits</title></rect>
+    <rect x="342" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-05-12 · 14 commits</title></rect>
+    <rect x="342" y="42" width="12" height="12" rx="2.5" class="c3"><title>2026-05-13 · 9 commits</title></rect>
+    <rect x="342" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-05-14 · 50 commits</title></rect>
+    <rect x="342" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-05-15 · 17 commits</title></rect>
+    <rect x="342" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-05-16 · 0 commits</title></rect>
+    <rect x="356" y="0" width="12" height="12" rx="2.5" class="c2"><title>2026-05-17 · 5 commits</title></rect>
+    <rect x="356" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-05-18 · 20 commits</title></rect>
+    <rect x="356" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-05-19 · 36 commits</title></rect>
+    <rect x="356" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-05-20 · 31 commits</title></rect>
+    <rect x="356" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-05-21 · 18 commits</title></rect>
+    <rect x="356" y="70" width="12" height="12" rx="2.5" class="c3"><title>2026-05-22 · 6 commits</title></rect>
+    <rect x="356" y="84" width="12" height="12" rx="2.5" class="c2"><title>2026-05-23 · 5 commits</title></rect>
+    <rect x="370" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-05-24 · 0 commits</title></rect>
+    <rect x="370" y="14" width="12" height="12" rx="2.5" class="c3"><title>2026-05-25 · 9 commits</title></rect>
+    <rect x="370" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-05-26 · 17 commits</title></rect>
+    <rect x="370" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-05-27 · 21 commits</title></rect>
+    <rect x="370" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-05-28 · 38 commits</title></rect>
+    <rect x="370" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-05-29 · 28 commits</title></rect>
+    <rect x="370" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-05-30 · 0 commits</title></rect>
+    <rect x="384" y="0" width="12" height="12" rx="2.5" class="c2"><title>2026-05-31 · 4 commits</title></rect>
+    <text x="384" y="-10" class="muted">Jun</text>
+    <rect x="384" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-06-01 · 38 commits</title></rect>
+    <rect x="384" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-06-02 · 46 commits</title></rect>
+    <rect x="384" y="42" width="12" height="12" rx="2.5" class="c0"><title>2026-06-03 · 0 commits</title></rect>
+    <rect x="384" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-06-04 · 23 commits</title></rect>
+    <rect x="384" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-06-05 · 45 commits</title></rect>
+    <rect x="384" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-06-06 · 0 commits</title></rect>
+    <rect x="398" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-06-07 · 0 commits</title></rect>
+    <rect x="398" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-06-08 · 22 commits</title></rect>
+    <rect x="398" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-06-09 · 24 commits</title></rect>
+    <rect x="398" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-06-10 · 13 commits</title></rect>
+    <rect x="398" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-06-11 · 17 commits</title></rect>
+    <rect x="398" y="70" width="12" height="12" rx="2.5" class="c2"><title>2026-06-12 · 5 commits</title></rect>
+    <rect x="398" y="84" width="12" height="12" rx="2.5" class="c1"><title>2026-06-13 · 1 commit</title></rect>
+    <rect x="412" y="0" width="12" height="12" rx="2.5" class="c4"><title>2026-06-14 · 11 commits</title></rect>
+    <rect x="412" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-06-15 · 26 commits</title></rect>
+    <rect x="412" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-06-16 · 19 commits</title></rect>
+    <rect x="412" y="42" width="12" height="12" rx="2.5" class="c3"><title>2026-06-17 · 6 commits</title></rect>
+    <rect x="412" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-06-18 · 19 commits</title></rect>
+    <rect x="412" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-06-19 · 13 commits</title></rect>
+    <rect x="412" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-06-20 · 0 commits</title></rect>
+    <rect x="426" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-06-21 · 0 commits</title></rect>
+    <rect x="426" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-06-22 · 23 commits</title></rect>
+    <rect x="426" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-06-23 · 67 commits</title></rect>
+    <rect x="426" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-06-24 · 30 commits</title></rect>
+    <rect x="426" y="56" width="12" height="12" rx="2.5" class="c1"><title>2026-06-25 · 2 commits</title></rect>
+    <rect x="426" y="70" width="12" height="12" rx="2.5" class="c0"><title>2026-06-26 · 0 commits</title></rect>
+    <rect x="426" y="84" width="12" height="12" rx="2.5" class="c4"><title>2026-06-27 · 14 commits</title></rect>
+    <rect x="440" y="0" width="12" height="12" rx="2.5" class="c4"><title>2026-06-28 · 10 commits</title></rect>
+    <rect x="440" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-06-29 · 22 commits</title></rect>
+    <rect x="440" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-06-30 · 44 commits</title></rect>
+    <text x="440" y="-10" class="muted">Jul</text>
+    <rect x="440" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-07-01 · 10 commits</title></rect>
+    <rect x="440" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-07-02 · 23 commits</title></rect>
+    <rect x="440" y="70" width="12" height="12" rx="2.5" class="c3"><title>2026-07-03 · 8 commits</title></rect>
+    <rect x="440" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-07-04 · 0 commits</title></rect>
+    <rect x="454" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-07-05 · 0 commits</title></rect>
+    <rect x="454" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-07-06 · 16 commits</title></rect>
+    <rect x="454" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-07-07 · 44 commits</title></rect>
+    <rect x="454" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-07-08 · 29 commits</title></rect>
+    <rect x="454" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-07-09 · 57 commits</title></rect>
+    <rect x="454" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-07-10 · 13 commits</title></rect>
+    <rect x="454" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-07-11 · 0 commits</title></rect>
+    <rect x="468" y="0" width="12" height="12" rx="2.5" class="c4"><title>2026-07-12 · 18 commits</title></rect>
+    <rect x="468" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-07-13 · 16 commits</title></rect>
+    <rect x="468" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-07-14 · 11 commits</title></rect>
+    <rect x="468" y="42" width="12" height="12" rx="2.5" class="c3"><title>2026-07-15 · 6 commits</title></rect>
+    <rect x="468" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-07-16 · 10 commits</title></rect>
+    <rect x="468" y="70" width="12" height="12" rx="2.5" class="c0"><title>2026-07-17 · 0 commits</title></rect>
+    <rect x="468" y="84" width="12" height="12" rx="2.5" class="c4"><title>2026-07-18 · 20 commits</title></rect>
+    <rect x="482" y="0" width="12" height="12" rx="2.5" class="c2"><title>2026-07-19 · 3 commits</title></rect>
+    <rect x="482" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-07-20 · 26 commits</title></rect>
+    <rect x="482" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-07-21 · 45 commits</title></rect>
+    <rect x="482" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-07-22 · 63 commits</title></rect>
+    <rect x="482" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-07-23 · 49 commits</title></rect>
+    <rect x="482" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-07-24 · 24 commits</title></rect>
+    <rect x="482" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-07-25 · 0 commits</title></rect>
+    <rect x="496" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-07-26 · 0 commits</title></rect>
+    <rect x="496" y="14" width="12" height="12" rx="2.5" class="c0"><title>2026-07-27 · 0 commits</title></rect>
+    <rect x="496" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-07-28 · 35 commits</title></rect>
+    <rect x="496" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-07-29 · 14 commits</title></rect>
+    <rect x="496" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-07-30 · 21 commits</title></rect>
+    <rect x="496" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-07-31 · 28 commits</title></rect>
+    <text x="496" y="-10" class="muted">Aug</text>
+    <rect x="496" y="84" width="12" height="12" rx="2.5" class="c3"><title>2026-08-01 · 6 commits</title></rect>
+    <rect x="510" y="0" width="12" height="12" rx="2.5" class="c2"><title>2026-08-02 · 4 commits</title></rect>
+    <rect x="510" y="14" width="12" height="12" rx="2.5" class="c2"><title>2026-08-03 · 4 commits</title></rect>
+    <rect x="510" y="28" width="12" height="12" rx="2.5" class="c0"><title>2026-08-04 · 0 commits</title></rect>
+    <rect x="510" y="42" width="12" height="12" rx="2.5" class="c3"><title>2026-08-05 · 6 commits</title></rect>
+    <rect x="510" y="56" width="12" height="12" rx="2.5" class="c0"><title>2026-08-06 · 0 commits</title></rect>
+    <rect x="510" y="70" width="12" height="12" rx="2.5" class="c0"><title>2026-08-07 · 0 commits</title></rect>
+    <rect x="510" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-08-08 · 0 commits</title></rect>
+    <rect x="524" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-08-09 · 0 commits</title></rect>
+    <rect x="524" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-08-10 · 44 commits</title></rect>
+    <rect x="524" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-08-11 · 49 commits</title></rect>
+    <rect x="524" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-08-12 · 19 commits</title></rect>
+    <rect x="524" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-08-13 · 17 commits</title></rect>
+    <rect x="524" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-08-14 · 61 commits</title></rect>
+    <rect x="524" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-08-15 · 0 commits</title></rect>
+    <rect x="538" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-08-16 · 0 commits</title></rect>
+    <rect x="538" y="14" width="12" height="12" rx="2.5" class="c0"><title>2026-08-17 · 0 commits</title></rect>
+    <rect x="538" y="28" width="12" height="12" rx="2.5" class="c3"><title>2026-08-18 · 6 commits</title></rect>
+    <rect x="538" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-08-19 · 15 commits</title></rect>
+    <rect x="538" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-08-20 · 52 commits</title></rect>
+    <rect x="538" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-08-21 · 80 commits</title></rect>
+    <rect x="538" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-08-22 · 0 commits</title></rect>
+    <rect x="552" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-08-23 · 0 commits</title></rect>
+    <rect x="552" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-08-24 · 10 commits</title></rect>
+    <rect x="552" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-08-25 · 40 commits</title></rect>
+    <rect x="552" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-08-26 · 54 commits</title></rect>
+    <rect x="552" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-08-27 · 45 commits</title></rect>
+    <rect x="552" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-08-28 · 24 commits</title></rect>
+    <rect x="552" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-08-29 · 0 commits</title></rect>
+    <rect x="566" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-08-30 · 0 commits</title></rect>
+    <rect x="566" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-08-31 · 40 commits</title></rect>
+    <text x="566" y="-10" class="muted">Sep</text>
+    <rect x="566" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-09-01 · 97 commits</title></rect>
+    <rect x="566" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-09-02 · 38 commits</title></rect>
+    <rect x="566" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-09-03 · 22 commits</title></rect>
+    <rect x="566" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-09-04 · 48 commits</title></rect>
+    <rect x="566" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-09-05 · 0 commits</title></rect>
+    <rect x="580" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-09-06 · 0 commits</title></rect>
+    <rect x="580" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-09-07 · 36 commits</title></rect>
+    <rect x="580" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-09-08 · 59 commits</title></rect>
+    <rect x="580" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-09-09 · 53 commits</title></rect>
+    <rect x="580" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-09-10 · 47 commits</title></rect>
+    <rect x="580" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-09-11 · 23 commits</title></rect>
+    <rect x="580" y="84" width="12" height="12" rx="2.5" class="c4"><title>2026-09-12 · 28 commits</title></rect>
+    <rect x="594" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-09-13 · 0 commits</title></rect>
+    <rect x="594" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-09-14 · 54 commits</title></rect>
+    <rect x="594" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-09-15 · 38 commits</title></rect>
+    <rect x="594" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-09-16 · 27 commits</title></rect>
+    <rect x="594" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-09-17 · 33 commits</title></rect>
+    <rect x="594" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-09-18 · 36 commits</title></rect>
+    <rect x="594" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-09-19 · 0 commits</title></rect>
+    <rect x="608" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-09-20 · 0 commits</title></rect>
+    <rect x="608" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-09-21 · 33 commits</title></rect>
+    <rect x="608" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-09-22 · 14 commits</title></rect>
+    <rect x="608" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-09-23 · 22 commits</title></rect>
+    <rect x="608" y="56" width="12" height="12" rx="2.5" class="c0"><title>2026-09-24 · 0 commits</title></rect>
+    <rect x="608" y="70" width="12" height="12" rx="2.5" class="c0"><title>2026-09-25 · 0 commits</title></rect>
+    <rect x="608" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-09-26 · 0 commits</title></rect>
+    <rect x="622" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-09-27 · 0 commits</title></rect>
+    <rect x="622" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-09-28 · 67 commits</title></rect>
+    <rect x="622" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-09-29 · 34 commits</title></rect>
+    <rect x="622" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-09-30 · 41 commits</title></rect>
+    <text x="622" y="-10" class="muted">Oct</text>
+    <rect x="622" y="56" width="12" height="12" rx="2.5" class="c3"><title>2026-10-01 · 9 commits</title></rect>
+    <rect x="622" y="70" width="12" height="12" rx="2.5" class="c0"><title>2026-10-02 · 0 commits</title></rect>
+    <rect x="622" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-10-03 · 0 commits</title></rect>
+    <rect x="636" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-10-04 · 0 commits</title></rect>
+    <rect x="636" y="14" width="12" height="12" rx="2.5" class="c0"><title>2026-10-05 · 0 commits</title></rect>
+    <rect x="636" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-10-06 · 10 commits</title></rect>
+    <rect x="636" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-10-07 · 36 commits</title></rect>
+    <rect x="636" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-10-08 · 14 commits</title></rect>
+    <rect x="636" y="70" width="12" height="12" rx="2.5" class="c0"><title>2026-10-09 · 0 commits</title></rect>
+    <rect x="636" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-10-10 · 0 commits</title></rect>
+    <rect x="650" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-10-11 · 0 commits</title></rect>
+    <rect x="650" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-10-12 · 19 commits</title></rect>
+    <rect x="650" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-10-13 · 24 commits</title></rect>
+    <rect x="650" y="42" width="12" height="12" rx="2.5" class="c0"><title>2026-10-14 · 0 commits</title></rect>
+    <rect x="650" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-10-15 · 23 commits</title></rect>
+    <rect x="650" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-10-16 · 37 commits</title></rect>
+    <rect x="650" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-10-17 · 0 commits</title></rect>
+    <rect x="664" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-10-18 · 0 commits</title></rect>
+    <rect x="664" y="14" width="12" height="12" rx="2.5" class="c0"><title>2026-10-19 · 0 commits</title></rect>
+    <rect x="664" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-10-20 · 32 commits</title></rect>
+    <rect x="664" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-10-21 · 47 commits</title></rect>
+    <rect x="664" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-10-22 · 57 commits</title></rect>
+    <rect x="664" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-10-23 · 33 commits</title></rect>
+    <rect x="664" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-10-24 · 0 commits</title></rect>
+    <rect x="678" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-10-25 · 0 commits</title></rect>
+    <rect x="678" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-10-26 · 50 commits</title></rect>
+    <rect x="678" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-10-27 · 73 commits</title></rect>
+    <rect x="678" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-10-28 · 77 commits</title></rect>
+    <rect x="678" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-10-29 · 133 commits</title></rect>
+    <rect x="678" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-10-30 · 93 commits</title></rect>
+    <rect x="678" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-10-31 · 0 commits</title></rect>
+    <text x="692" y="-10" class="muted">Nov</text>
+    <rect x="692" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-11-01 · 0 commits</title></rect>
+    <rect x="692" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-11-02 · 68 commits</title></rect>
+    <rect x="692" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-11-03 · 92 commits</title></rect>
+    <rect x="692" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-11-04 · 55 commits</title></rect>
+    <rect x="692" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-11-05 · 92 commits</title></rect>
+    <rect x="692" y="70" width="12" height="12" rx="2.5" class="c1"><title>2026-11-06 · 1 commit</title></rect>
+    <rect x="692" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-11-07 · 0 commits</title></rect>
+    <rect x="706" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-11-08 · 0 commits</title></rect>
+    <rect x="706" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-11-09 · 22 commits</title></rect>
+    <rect x="706" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-11-10 · 111 commits</title></rect>
+    <rect x="706" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-11-11 · 45 commits</title></rect>
+    <rect x="706" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-11-12 · 162 commits</title></rect>
+    <rect x="706" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-11-13 · 100 commits</title></rect>
+    <rect x="706" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-11-14 · 0 commits</title></rect>
+    <rect x="720" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-11-15 · 0 commits</title></rect>
+    <rect x="720" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-11-16 · 67 commits</title></rect>
+    <rect x="720" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-11-17 · 65 commits</title></rect>
+    <rect x="720" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-11-18 · 142 commits</title></rect>
+    <rect x="720" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-11-19 · 66 commits</title></rect>
+    <rect x="720" y="70" width="12" height="12" rx="2.5" class="c0"><title>2026-11-20 · 0 commits</title></rect>
+    <rect x="720" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-11-21 · 0 commits</title></rect>
+    <rect x="734" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-11-22 · 0 commits</title></rect>
+    <rect x="734" y="14" width="12" height="12" rx="2.5" class="c0"><title>2026-11-23 · 0 commits</title></rect>
+    <rect x="734" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-11-24 · 70 commits</title></rect>
+    <rect x="734" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-11-25 · 123 commits</title></rect>
+    <rect x="734" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-11-26 · 95 commits</title></rect>
+    <rect x="734" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-11-27 · 24 commits</title></rect>
+    <rect x="734" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-11-28 · 0 commits</title></rect>
+    <rect x="748" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-11-29 · 0 commits</title></rect>
+    <rect x="748" y="14" width="12" height="12" rx="2.5" class="c0"><title>2026-11-30 · 0 commits</title></rect>
+    <text x="748" y="-10" class="muted">Dec</text>
+    <rect x="748" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-12-01 · 142 commits</title></rect>
+    <rect x="748" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-12-02 · 138 commits</title></rect>
+    <rect x="748" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-12-03 · 149 commits</title></rect>
+    <rect x="748" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-12-04 · 51 commits</title></rect>
+    <rect x="748" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-12-05 · 0 commits</title></rect>
+    <rect x="762" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-12-06 · 0 commits</title></rect>
+    <rect x="762" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-12-07 · 89 commits</title></rect>
+    <rect x="762" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-12-08 · 86 commits</title></rect>
+    <rect x="762" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-12-09 · 195 commits</title></rect>
+    <rect x="762" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-12-10 · 78 commits</title></rect>
+    <rect x="762" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-12-11 · 69 commits</title></rect>
+    <rect x="762" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-12-12 · 0 commits</title></rect>
+    <rect x="776" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-12-13 · 0 commits</title></rect>
+    <rect x="776" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-12-14 · 58 commits</title></rect>
+    <rect x="776" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-12-15 · 59 commits</title></rect>
+    <rect x="776" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-12-16 · 57 commits</title></rect>
+    <rect x="776" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-12-17 · 69 commits</title></rect>
+    <rect x="776" y="70" width="12" height="12" rx="2.5" class="c4"><title>2026-12-18 · 54 commits</title></rect>
+    <rect x="776" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-12-19 · 0 commits</title></rect>
+    <rect x="790" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-12-20 · 0 commits</title></rect>
+    <rect x="790" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-12-21 · 128 commits</title></rect>
+    <rect x="790" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-12-22 · 71 commits</title></rect>
+    <rect x="790" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-12-23 · 46 commits</title></rect>
+    <rect x="790" y="56" width="12" height="12" rx="2.5" class="c4"><title>2026-12-24 · 154 commits</title></rect>
+    <rect x="790" y="70" width="12" height="12" rx="2.5" class="c0"><title>2026-12-25 · 0 commits</title></rect>
+    <rect x="790" y="84" width="12" height="12" rx="2.5" class="c0"><title>2026-12-26 · 0 commits</title></rect>
+    <rect x="804" y="0" width="12" height="12" rx="2.5" class="c0"><title>2026-12-27 · 0 commits</title></rect>
+    <rect x="804" y="14" width="12" height="12" rx="2.5" class="c4"><title>2026-12-28 · 94 commits</title></rect>
+    <rect x="804" y="28" width="12" height="12" rx="2.5" class="c4"><title>2026-12-29 · 310 commits</title></rect>
+    <rect x="804" y="42" width="12" height="12" rx="2.5" class="c4"><title>2026-12-30 · 37 commits</title></rect>
+  </g>
+  <text x="708" y="324" class="right muted">Less</text><rect class="c0" x="719" y="314" width="12" height="12" rx="2.5"/><rect class="c1" x="734" y="314" width="12" height="12" rx="2.5"/><rect class="c2" x="749" y="314" width="12" height="12" rx="2.5"/><rect class="c3" x="764" y="314" width="12" height="12" rx="2.5"/><rect class="c4" x="779" y="314" width="12" height="12" rx="2.5"/><text x="830" y="324" class="right muted">More</text>
+  <text x="32" y="360" class="account">@sunshinemoongit  ·  964</text>
+  <text x="248" y="360" class="account">@datco-twkang  ·  8,354</text>
+</svg>
