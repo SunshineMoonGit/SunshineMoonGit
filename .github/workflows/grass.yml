@@ -12,9 +12,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: SunshineMoonGit/grass@9f92ffd148b8b3e16f8b3abc44a960d749993206
+      - uses: SunshineMoonGit/grass@30a8ca701ba1efe75b1b57f1300ad7feccff8f8a
         with:
           accounts: SunshineMoonGit, datco-twkang
+          labels: '{"sunshinemoongit":"Personal Account","datco-twkang":"Work Account"}'
           timezone: Asia/Seoul
           theme: github
           owners: |
