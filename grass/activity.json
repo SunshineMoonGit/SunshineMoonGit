@@ -4,7 +4,7 @@
   "accounts": {
     "sunshinemoongit": {
       "id": "MDQ6VXNlcjkwNTkwOTk5",
-      "through": "2026-12-31",
+      "through": "2027-01-01",
       "days": {
         "2023-03-02": 1,
         "2024-09-24": 4,
@@ -275,7 +275,7 @@
     },
     "datco-twkang": {
       "id": "U_kgDODsD6vQ",
-      "through": "2026-12-31",
+      "through": "2027-01-01",
       "days": {
         "2025-12-12": 2,
         "2025-12-15": 5,
