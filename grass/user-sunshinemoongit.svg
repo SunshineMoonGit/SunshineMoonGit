@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="864" height="1099" viewBox="0 0 864 1099" role="img" aria-labelledby="title desc">
   <title id="title">Commit history · 1,380 commits, 264 active days, 21 days longest streak</title>
-  <desc id="desc">Personal Account · 2023-01-01 to 2027-01-01. Shades begin at 1, 3, 6 and 10 commits per day.</desc>
+  <desc id="desc">Personal Account · 2023-01-01 to 2027-01-02. Shades begin at 1, 3, 6 and 10 commits per day.</desc>
   <style>
     text { font: 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #1f292e; font-variant-numeric: tabular-nums }
     .muted { fill: #596673 }
@@ -34,14 +34,14 @@
     <rect class="c3" x="10" y="-1" width="8" height="8" rx="2"/>
   </g>
   <text x="61" y="40" class="heading">Commit history</text>
-  <text x="830" y="39" class="right muted">Jan 1, 2023 – Jan 1, 2027</text>
+  <text x="830" y="39" class="right muted">Jan 1, 2023 – Jan 2, 2027</text>
   <text x="32" y="79" class="value">1,380</text><text x="32" y="104" class="muted">Commits</text>
   <text x="306" y="79" class="value">264</text><text x="306" y="104" class="muted">Active days</text>
   <text x="580" y="79" class="value">21</text><text x="580" y="104" class="muted">Longest streak (days)</text>
   <path class="divider" d="M32 120H832 M32 1049H832"/>
   <g transform="translate(0 190)">
     <text x="32" y="-41" class="heading">2027</text><text x="830" y="-41" class="right muted">0 commits  ·  0 active days</text>
-    <text x="32" y="24" class="muted">Mon</text><text x="32" y="52" class="muted">Wed</text><text x="32" y="80" class="muted">Fri</text><text x="76" y="-10" class="muted">Jan</text><g class="week" style="--week:0"><rect x="76" y="70" width="12" height="12" rx="2.5" class="c0"><title>2027-01-01 · 0 commits</title></rect></g>
+    <text x="32" y="24" class="muted">Mon</text><text x="32" y="52" class="muted">Wed</text><text x="32" y="80" class="muted">Fri</text><text x="76" y="-10" class="muted">Jan</text><g class="week" style="--week:0"><rect x="76" y="70" width="12" height="12" rx="2.5" class="c0"><title>2027-01-01 · 0 commits</title></rect><rect x="76" y="84" width="12" height="12" rx="2.5" class="c0"><title>2027-01-02 · 0 commits</title></rect></g>
   </g>
   <g transform="translate(0 368)">
     <text x="32" y="-41" class="heading">2026</text><text x="830" y="-41" class="right muted">992 commits  ·  212 active days</text>
